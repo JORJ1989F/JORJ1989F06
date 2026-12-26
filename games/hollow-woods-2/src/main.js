@@ -207,7 +207,7 @@
       if (c.t > 1.5 && c.t < 4.5) R.text(H.TOUCH ? 'Tap to skip' : 'Space / Enter to skip', H.VIEW.W - 12, H.VIEW.H - 14, 11, 'right', 'rgba(255,255,255,.35)', 'system-ui, sans-serif');
     }
 
-    unlocked() { if (this.store.data.settings.allUnlocked) return H.LEVEL_ORDER.length - 1; const s = this.store.slot(this.slot); return Math.min(H.LEVEL_ORDER.length - 1, (s && s.unlocked) || 0); }
+    unlocked() { if (window.GK_ALL || this.store.data.settings.allUnlocked) return H.LEVEL_ORDER.length - 1; const s = this.store.slot(this.slot); return Math.min(H.LEVEL_ORDER.length - 1, (s && s.unlocked) || 0); }
 
     toggleAll() { this.store.setSettings({ allUnlocked: !this.store.data.settings.allUnlocked }); this.mapSel = Math.min(this.mapSel, this.unlocked()); }
 

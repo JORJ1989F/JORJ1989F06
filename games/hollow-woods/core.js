@@ -363,7 +363,7 @@ function S10(u,GY,dn){const alive=u<600?1:1-sm(u,600,700,0,1);
    if(y<-20||al<=0)continue;g.fillStyle='rgba(255,236,170,'+Math.min(1,al)*.85+')';g.shadowColor='#ffe9a8';g.shadowBlur=8;g.beginPath();g.arc(x,y,1.6+(i%3)*.7,0,7);g.fill()}g.restore()}}
 const OPT={ns:0,ua:0,z:1,run:1,mode:'story',q:1,mus:.8,sfx:.9,grain:0,vhs:0,shake:1,scarf:0,fly:0};try{Object.assign(OPT,JSON.parse(localStorage.getItem('jorj-hw-opt')||'{}'))}catch(e){}
 function saveOpt(){try{localStorage.setItem('jorj-hw-opt',JSON.stringify(OPT))}catch(e){}}
-const PG=()=>OPT.ua?NL-1:prog;
+const PG=()=>window.GK_ALL||OPT.ua?NL-1:prog;
 const UNI=['The Upside Orchard','The Paper Deep','The Static Sea','The Clockwork Sky','The Glass Dream','The Lantern Trench','The Hourglass','The Aurora Loom','The Ink Furnace','The Other Side'];
 // ---- new level segments (called from build) ----
 function hwSegments(C,k){const{o,F,D,N,A,gate,lever,X,Y,adv,rise,V}=k;

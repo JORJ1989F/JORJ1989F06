@@ -1,5 +1,5 @@
 // Offline support: keep a copy of everything on the first visit.
-const VERSION = 'origami-dev'; // the GitHub workflow stamps each build
+const VERSION = 'origami-dev-kit1'; // the GitHub workflow stamps each build
 const FILES = [
   './', 'index.html', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'js/main.js', 'js/state.js', 'js/engine.js', 'js/paper.js', 'js/fold.js', 'js/models.js', 'js/world.js',
