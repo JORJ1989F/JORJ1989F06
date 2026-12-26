@@ -4,6 +4,8 @@ Part of [JORJ-DOS](https://jorj1989f.github.io/JORJ1989F/). The games and apps a
 
 Produced by Jack Orville Rose Jr
 
+How each game was made to load faster: [SPEED.md](SPEED.md)
+
 This repo holds 23 games and apps, about 851 MB in all.
 
 | Title | Folder | Extra files |
