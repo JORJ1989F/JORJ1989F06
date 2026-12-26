@@ -16,7 +16,7 @@ This repo holds 23 games and apps, about 851 MB in all.
 | Charlie West | `games/charlie-west/` |  |
 | Chord Progression Pro | `games/chord-progression-pro/` |  |
 | Elk River Bandit | `games/elk-river-bandit/` |  |
-| Elk River Bandit 4K | `games/elk-river-bandit-4k/` |  |
+| Elk River Bandit Remastered | `games/elk-river-bandit-4k/` |  |
 | Factory Floor Simulator | `games/factory-floor/` |  |
 | Heron Knights | `games/heron-knights/` |  |
 | Hollow Woods | `games/hollow-woods/` |  |
