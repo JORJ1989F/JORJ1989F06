@@ -157,6 +157,7 @@ dl{grid-column:1/-1;margin:0;display:grid;grid-template-columns:repeat(auto-fit,
 
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/addons/","three/examples/jsm/":"./vendor/three/addons/","n8ao":"./vendor/N8AO.js","postprocessing":"./js/none.js"}}</script>
 <!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three/build/three.module.js">
 <link rel="modulepreload" href="./vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="./vendor/three/addons/postprocessing/RenderPass.js">
 <link rel="modulepreload" href="./vendor/three/addons/postprocessing/UnrealBloomPass.js">
@@ -169,6 +170,7 @@ dl{grid-column:1/-1;margin:0;display:grid;grid-template-columns:repeat(auto-fit,
 <link rel="modulepreload" href="./js/side.js">
 <link rel="modulepreload" href="./vendor/three/addons/utils/BufferGeometryUtils.js">
 <link rel="modulepreload" href="./vendor/three/addons/postprocessing/ShaderPass.js">
+<link rel="modulepreload" href="./vendor/N8AO.js">
 <link rel="modulepreload" href="./js/models.js">
 <link rel="modulepreload" href="./js/people.js">
 <link rel="modulepreload" href="./js/cine.js">
@@ -191,13 +193,14 @@ dl{grid-column:1/-1;margin:0;display:grid;grid-template-columns:repeat(auto-fit,
 <link rel="modulepreload" href="./js/none.js">
 <link rel="modulepreload" href="./vendor/three/build/three.core.js">
 <link rel="modulepreload" href="./js/streets.js">
+<link rel="preload" as="script" href="../shared/truelight.js">
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-600.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/bungee.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-500.woff2" crossorigin>
-<link rel="prefetch" href="./voice/voice.json">
-<link rel="preload" as="image" href="../shared/surf/detail.jpg" crossorigin fetchpriority="low">
-<link rel="prefetch" href="./data/clendenin.json">
+<link rel="prefetch" href="./voice/voice.json" fetchpriority="high">
+<link rel="preload" as="image" href="../shared/surf/detail.jpg" crossorigin fetchpriority="high">
+<link rel="prefetch" href="./data/clendenin.json" fetchpriority="high">
 <link rel="preload" as="image" href="./assets/mat_c.jpg" crossorigin fetchpriority="low">
 <link rel="preload" as="image" href="./assets/mat_n.jpg" crossorigin fetchpriority="low">
 <link rel="preload" as="image" href="./data/mask2.webp" crossorigin fetchpriority="low">

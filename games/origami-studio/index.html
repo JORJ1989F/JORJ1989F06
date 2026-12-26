@@ -15,6 +15,7 @@
     { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
   </script>
 <!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three/three.module.js">
 <link rel="modulepreload" href="./js/engine.js">
 <link rel="modulepreload" href="./js/models.js">
 <link rel="modulepreload" href="./js/world.js">
@@ -46,7 +47,8 @@
 <link rel="modulepreload" href="./js/mux.js">
 <link rel="modulepreload" href="./vendor/three/addons/utils/BufferGeometryUtils.js">
 <link rel="modulepreload" href="./vendor/three/addons/utils/SkeletonUtils.js">
-<link rel="preload" as="image" href="./thumbs/art/splash.jpg" fetchpriority="low">
+<link rel="preload" as="style" href="./style.css">
+<link rel="preload" as="image" href="./thumbs/art/splash.jpg" fetchpriority="high">
 <link rel="prefetch" href="./data/models.json">
 <link rel="prefetch" href="./data/pieces.json">
 <link rel="prefetch" href="./assets/manifest.json">

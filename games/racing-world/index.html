@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
-
 <link rel="icon" href="icon.svg">
 <title>Racing World - The Big One</title>
 <meta name="author" content="Produced by Jack Orville Rose Jr">
@@ -192,6 +191,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:30px;margin:0}
 <script src="../shared/truelight.js" data-look='{"detail":0.2,"scale":0.25,"bump":0.5,"gloss":0.6,"ao":0.9,"radius":1.1,"reach":130,"bounce":0.4,"bloom":0.08,"clarity":0.28,"film":0.15,"calm":0.05,"sharp":0.2,"vig":0,"grain":0,"warm":0}'></script>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
 <!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three.module.min.js">
 <link rel="modulepreload" href="./js/data.js">
 <link rel="modulepreload" href="./js/trackmath.js">
 <link rel="modulepreload" href="./js/sim.js">
@@ -216,6 +216,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:30px;margin:0}
 <link rel="modulepreload" href="./vendor/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="./vendor/postprocessing/Pass.js">
 <link rel="modulepreload" href="./vendor/shaders/LuminosityHighPassShader.js">
+<link rel="preload" as="script" href="../shared/truelight.js">
 <link rel="preload" as="font" type="font/woff2" href="./fonts/saira-extra-condensed-latin-900-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/saira-latin-500-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/saira-extra-condensed-latin-800-normal.woff2" crossorigin>

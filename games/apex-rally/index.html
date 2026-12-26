@@ -11,6 +11,8 @@
 <link rel="stylesheet" href="apex.css">
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.webgpu.js","three/webgpu":"./vendor/three/build/three.webgpu.js","three/tsl":"./vendor/three/build/three.tsl.js","three/addons/":"./vendor/three/jsm/"}}</script>
 <!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three/build/three.webgpu.js">
+<link rel="modulepreload" href="./vendor/three/build/three.tsl.js">
 <link rel="modulepreload" href="./vendor/three/jsm/tsl/display/BloomNode.js">
 <link rel="modulepreload" href="./vendor/three/jsm/tsl/display/GTAONode.js">
 <link rel="modulepreload" href="./vendor/three/jsm/tsl/display/FXAANode.js">
@@ -39,14 +41,16 @@
 <link rel="modulepreload" href="./src/scenery.js">
 <link rel="modulepreload" href="./vendor/three/build/three.core.js">
 <link rel="modulepreload" href="./vendor/three/jsm/utils/SkeletonUtils.js">
+<link rel="preload" as="style" href="./fonts/barlow.css">
+<link rel="preload" as="style" href="./apex.css">
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-latin-700-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-latin-600-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-latin-600-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./fonts/DSEG7Classic-Bold.woff2" crossorigin>
-<link rel="prefetch" href="./offline.json">
-<link rel="prefetch" href="./data/wv/index.json">
-<link rel="prefetch" href="./data/oh/index.json">
+<link rel="prefetch" href="./offline.json" fetchpriority="high">
+<link rel="prefetch" href="./data/wv/index.json" fetchpriority="high">
+<link rel="prefetch" href="./data/oh/index.json" fetchpriority="high">
 <link rel="prefetch" href="./data/ri/index.json">
 <link rel="prefetch" href="./data/vt/index.json">
 <link rel="prefetch" href="./data/sd/index.json">
