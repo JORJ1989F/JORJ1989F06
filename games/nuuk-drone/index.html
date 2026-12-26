@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nuuk drone sim</title>
@@ -9,6 +9,26 @@
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="css/app.css">
 <script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./lib/Sky.js">
+<link rel="modulepreload" href="./js/terrain.js">
+<link rel="modulepreload" href="./js/world.js">
+<link rel="modulepreload" href="./js/water.js">
+<link rel="modulepreload" href="./js/drone.js">
+<link rel="modulepreload" href="./js/input.js">
+<link rel="modulepreload" href="./js/hud.js">
+<link rel="modulepreload" href="./js/sun.js">
+<link rel="modulepreload" href="./lib/three.core.js">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-latin-600-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-latin-500-normal.woff2" crossorigin>
+<link rel="prefetch" href="./data/world.json">
+<link rel="prefetch" href="./data/height.png">
+<link rel="prefetch" href="./data/height_far.png">
+<link rel="prefetch" href="./data/cover.png">
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
 </head>
 <body>
 <canvas id="view" aria-label="Flight view"></canvas>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
 <script src="../shared/truelight.js" data-look='{"detail":0.4,"scale":0.35,"bump":0.5,"gloss":0.6,"ao":0.9,"radius":0.7,"reach":60,"bounce":0.4,"bloom":0.08,"clarity":0.22,"film":0.15,"calm":0.08,"sharp":0.2,"vig":0,"grain":0,"warm":0}'></script>
 
 <title>Charlie West</title>
@@ -156,6 +156,115 @@ dl{grid-column:1/-1;margin:0;display:grid;grid-template-columns:repeat(auto-fit,
 <section id="mini" hidden><header><span id="minit"></span><span id="minih"></span><button id="miniq">Leave</button></header><canvas id="minic"></canvas></section>
 
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/addons/","three/examples/jsm/":"./vendor/three/addons/","n8ao":"./vendor/N8AO.js","postprocessing":"./js/none.js"}}</script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/EffectComposer.js">
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/RenderPass.js">
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/OutputPass.js">
+<link rel="modulepreload" href="./js/world.js">
+<link rel="modulepreload" href="./vendor/three/addons/geometries/RoundedBoxGeometry.js">
+<link rel="modulepreload" href="./js/regions.js">
+<link rel="modulepreload" href="./js/steps.js">
+<link rel="modulepreload" href="./js/knock.js">
+<link rel="modulepreload" href="./js/side.js">
+<link rel="modulepreload" href="./vendor/three/addons/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/ShaderPass.js">
+<link rel="modulepreload" href="./js/models.js">
+<link rel="modulepreload" href="./js/people.js">
+<link rel="modulepreload" href="./js/cine.js">
+<link rel="modulepreload" href="./js/rooms.js">
+<link rel="modulepreload" href="./js/shops.js">
+<link rel="modulepreload" href="./js/script.js">
+<link rel="modulepreload" href="./js/mini.js">
+<link rel="modulepreload" href="./js/audio.js">
+<link rel="modulepreload" href="./js/story.js">
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/Pass.js">
+<link rel="modulepreload" href="./vendor/three/addons/shaders/CopyShader.js">
+<link rel="modulepreload" href="./vendor/three/addons/postprocessing/MaskPass.js">
+<link rel="modulepreload" href="./vendor/three/addons/shaders/LuminosityHighPassShader.js">
+<link rel="modulepreload" href="./vendor/three/addons/shaders/OutputShader.js">
+<link rel="modulepreload" href="./js/chapters.js">
+<link rel="modulepreload" href="./js/flora.js">
+<link rel="modulepreload" href="./js/sidegen.js">
+<link rel="modulepreload" href="./js/kit.js">
+<link rel="modulepreload" href="./vendor/three/addons/environments/RoomEnvironment.js">
+<link rel="modulepreload" href="./js/none.js">
+<link rel="modulepreload" href="./vendor/three/build/three.core.js">
+<link rel="modulepreload" href="./js/streets.js">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/bungee.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-700.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-condensed-500.woff2" crossorigin>
+<link rel="prefetch" href="./voice/voice.json">
+<link rel="preload" as="image" href="../shared/surf/detail.jpg" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./data/clendenin.json">
+<link rel="preload" as="image" href="./assets/mat_c.jpg" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/mat_n.jpg" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./data/mask2.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./assets/trees.json">
+<link rel="preload" as="image" href="./assets/leaf_oak.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/leaf_ash.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/leaf_aspen.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/leaf_pine.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/bark_oak.jpg" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/bark_birch.jpg" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/bark_pine.jpg" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./data/ground2.jpg" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./assets/people.json">
+<link rel="preload" as="image" href="./assets/wade.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/opal.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/opal_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/buck.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/buck_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/dee.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/dee_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/f1.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/f2.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/f3.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/f4.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/f5.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/f6.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m1.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m1_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m2.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m2_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m3.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m3_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m4.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m4_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m5.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m5_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m6.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m6_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m7.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m7_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m8.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/m8_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/cop.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/cop_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/vance.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/vance_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/cutter.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/cutter_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/june.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/june_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/dobbs.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/dobbs_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/ray.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/ray_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_work.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_work_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_suit.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_suit_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_jacket.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_jacket_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_field.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_field_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_night.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./assets/wade_night_n.webp" crossorigin fetchpriority="low">
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
 <script type="module" src="js/game.js"></script>
 <script>
 // Inside the game library: hide its Back button while playing, and offer a way out from the pause menu.

@@ -5,7 +5,14 @@
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="producer" content="Produced by Jack Orville Rose Jr">
 
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./content.js">
+<link rel="modulepreload" href="./engine.js">
+<link rel="preload" as="image" href="./assets/pelagos-noir.jpg" fetchpriority="low">
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
   <meta name="theme-color" content="#101214"><link rel="icon" type="image/png" href="assets/favicon.png"><meta name="description" content="Tide of Cinders — a tactical colony campaign across the Pelagos archipelago.">
   <title>Tide of Cinders</title><link rel="stylesheet" href="styles.css">
 </head>

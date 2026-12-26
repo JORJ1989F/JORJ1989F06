@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><script src="../shared/hubpad.js" data-app="elk-river-bandit-4k"></script>
-<meta charset="utf-8">
+<meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Elk River Bandit Remastered</title>
 <meta name="author" content="Jack Orville Rose Jr">
@@ -86,6 +86,75 @@
 <script src="version.js"></script>
 <script src="config.js"></script>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./gfx/engine.js">
+<link rel="modulepreload" href="./gfx/base.js">
+<link rel="modulepreload" href="./gfx/stage.js">
+<link rel="modulepreload" href="./gfx/world.js">
+<link rel="modulepreload" href="./gfx/air.js">
+<link rel="modulepreload" href="./gfx/maps.js">
+<link rel="modulepreload" href="./gfx/actors.js">
+<link rel="modulepreload" href="./gfx/props.js">
+<link rel="modulepreload" href="./gfx/beast.js">
+<link rel="modulepreload" href="./gfx/mats.js">
+<link rel="modulepreload" href="./gfx/land.js">
+<link rel="modulepreload" href="./gfx/rooms.js">
+<link rel="modulepreload" href="./gfx/people.js">
+<link rel="modulepreload" href="./vendor/three.module.js">
+<link rel="modulepreload" href="./gfx/sky.js">
+<link rel="modulepreload" href="./gfx/post.js">
+<link rel="modulepreload" href="./gfx/water.js">
+<link rel="modulepreload" href="./gfx/kit.js">
+<link rel="modulepreload" href="./vendor/addons/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="./gfx/sights.js">
+<link rel="modulepreload" href="./vendor/three.core.js">
+<link rel="modulepreload" href="./vendor/addons/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="./vendor/addons/utils/SkeletonUtils.js">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/display.woff2" crossorigin>
+<link rel="preload" as="image" href="./img/bin.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./img/mode-runner.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./img/mode-platformer.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./img/mode-free.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./img/mode-spelling.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/water_n.jpg" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./gfx/data/trees.bin">
+<link rel="prefetch" href="./gfx/data/m/namaqualand_boulder_05.glb">
+<link rel="prefetch" href="./gfx/data/c/raccoon.bin">
+<link rel="prefetch" href="./gfx/data/m/fern_02.glb">
+<link rel="prefetch" href="./gfx/data/m/weed_plant_02.glb">
+<link rel="prefetch" href="./gfx/data/m/nettle_plant.glb">
+<link rel="prefetch" href="./gfx/data/m/rock_moss_set_01.glb">
+<link rel="prefetch" href="./gfx/data/m/rock_moss_set_02.glb">
+<link rel="prefetch" href="./gfx/data/m/dry_branches_medium_01.glb">
+<link rel="prefetch" href="./gfx/data/m/dead_tree_trunk.glb">
+<link rel="preload" as="image" href="./gfx/data/t/grass_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/grass_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/gravel_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/gravel_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/boak_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/boak_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/leaves.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/bwillow_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/bwillow_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/bpine_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/bpine_n.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./gfx/data/c/possum.bin">
+<link rel="prefetch" href="./gfx/data/c/cat.bin">
+<link rel="prefetch" href="./gfx/data/c/dog.bin">
+<link rel="prefetch" href="./gfx/data/c/crow.bin">
+<link rel="prefetch" href="./gfx/data/c/armadillo.bin">
+<link rel="prefetch" href="./gfx/data/c/mouse.bin">
+<link rel="prefetch" href="./gfx/data/c/bear.bin">
+<link rel="prefetch" href="./gfx/data/c/coyote.bin">
+<link rel="prefetch" href="./gfx/data/p/owner.bin">
+<link rel="preload" as="image" href="./gfx/data/p/owner.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/steel_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/steel_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/fabric_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/fabric_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/boards_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./gfx/data/t/boards_n.webp" crossorigin fetchpriority="low">
+<!-- /speed -->
 <script src="app.js"></script>
 <script type="module" src="gfx/start.js"></script>
 <script src="launch.js"></script>

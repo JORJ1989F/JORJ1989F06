@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Factory Floor Simulator</title>
+<html lang="en"><head><meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<title>Factory Floor Simulator</title>
 <!-- Factory Floor Simulator. Produced by Jack Orville Rose Jr -->
 <meta name="author" content="Produced by Jack Orville Rose Jr">
 <meta name="description" content="Watch 27 things being made from start to finish in realistic 3D, or take the controls and make them yourself.">
@@ -85,6 +86,37 @@ body:not(.watch) :is(#cap,#wbar){display:none}.watch :is(#act,#judge,#how){displ
 <section id="menu" hidden><div><header><h2>Stations</h2><div class="row"><button id="mAll">All products</button><button id="mX">Close</button></div></header><ol id="list"></ol></div></section>
 
 <script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./js/engine.js">
+<link rel="modulepreload" href="./js/stations.js">
+<link rel="modulepreload" href="./js/mech.js">
+<link rel="modulepreload" href="./js/catalog.js">
+<link rel="modulepreload" href="./js/props.js">
+<link rel="modulepreload" href="./js/fork.js">
+<link rel="modulepreload" href="./js/audio.js">
+<link rel="modulepreload" href="./js/auto.js">
+<link rel="modulepreload" href="./lib/three.module.min.js">
+<link rel="modulepreload" href="./js/handmesh.js">
+<link rel="modulepreload" href="./js/lines1.js">
+<link rel="modulepreload" href="./js/lines2.js">
+<link rel="modulepreload" href="./js/lines3.js">
+<link rel="modulepreload" href="./js/more1.js">
+<link rel="modulepreload" href="./js/more2.js">
+<link rel="modulepreload" href="./js/more3.js">
+<link rel="modulepreload" href="./js/home.js">
+<link rel="modulepreload" href="./js/home1.js">
+<link rel="modulepreload" href="./js/home2.js">
+<link rel="modulepreload" href="./js/home3.js">
+<link rel="modulepreload" href="./js/home4.js">
+<link rel="modulepreload" href="./js/home5.js">
+<link rel="modulepreload" href="./js/mech2.js">
+<link rel="modulepreload" href="./js/props2.js">
+<link rel="modulepreload" href="./js/props3.js">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-semi-condensed-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/barlow-semi-condensed-latin-600-normal.woff2" crossorigin>
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
 <script type="module">
 const b = document.getElementById('begin');
 try {

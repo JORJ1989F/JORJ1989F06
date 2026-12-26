@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><script src="../shared/stamp.js" data-updated="2026-12-25 04:58 ET"></script><script src="../shared/hubpad.js" data-app="animation/apps/origamistudio"></script>
-  <meta charset="utf-8">
+  <meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
   <title>Origami Studio</title>
 <meta name="author" content="Jack Orville Rose Jr">
@@ -14,6 +14,96 @@
   <script type="importmap">
     { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
   </script>
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./js/engine.js">
+<link rel="modulepreload" href="./js/models.js">
+<link rel="modulepreload" href="./js/world.js">
+<link rel="modulepreload" href="./js/paper.js">
+<link rel="modulepreload" href="./js/state.js">
+<link rel="modulepreload" href="./js/ui.js">
+<link rel="modulepreload" href="./js/audio.js">
+<link rel="modulepreload" href="./js/make.js">
+<link rel="modulepreload" href="./js/set.js">
+<link rel="modulepreload" href="./js/animate.js">
+<link rel="modulepreload" href="./js/share.js">
+<link rel="modulepreload" href="./js/tutorial.js">
+<link rel="modulepreload" href="./js/text.js">
+<link rel="modulepreload" href="./js/move.js">
+<link rel="modulepreload" href="./js/demos.js">
+<link rel="modulepreload" href="./js/menus.js">
+<link rel="modulepreload" href="./js/flat/studio.js">
+<link rel="modulepreload" href="./js/chrome.js">
+<link rel="modulepreload" href="./js/flat/demos.js">
+<link rel="modulepreload" href="./js/prefs.js">
+<link rel="modulepreload" href="./vendor/three/addons/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="./js/bricks.js">
+<link rel="modulepreload" href="./js/fold.js">
+<link rel="modulepreload" href="./vendor/three/addons/exporters/GLTFExporter.js">
+<link rel="modulepreload" href="./js/export.js">
+<link rel="modulepreload" href="./js/flat/library.js">
+<link rel="modulepreload" href="./js/flat/draw.js">
+<link rel="modulepreload" href="./vendor/three/three.core.js">
+<link rel="modulepreload" href="./js/mux.js">
+<link rel="modulepreload" href="./vendor/three/addons/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="./vendor/three/addons/utils/SkeletonUtils.js">
+<link rel="preload" as="image" href="./thumbs/art/splash.jpg" fetchpriority="low">
+<link rel="prefetch" href="./data/models.json">
+<link rel="prefetch" href="./data/pieces.json">
+<link rel="prefetch" href="./assets/manifest.json">
+<link rel="prefetch" href="./maps/index.json">
+<link rel="prefetch" href="./maps/farm.json">
+<link rel="prefetch" href="./maps/moon.json">
+<link rel="prefetch" href="./maps/kitchen.json">
+<link rel="prefetch" href="./maps/pirate_beach.json">
+<link rel="prefetch" href="./maps/candy.json">
+<link rel="prefetch" href="./maps/dino_valley.json">
+<link rel="prefetch" href="./maps/castle.json">
+<link rel="prefetch" href="./maps/city.json">
+<link rel="prefetch" href="./maps/reef.json">
+<link rel="prefetch" href="./maps/snow_mountain.json">
+<link rel="prefetch" href="./maps/meadow.json">
+<link rel="prefetch" href="./maps/forest.json">
+<link rel="prefetch" href="./maps/desert.json">
+<link rel="prefetch" href="./maps/pyramids.json">
+<link rel="prefetch" href="./maps/jungle.json">
+<link rel="prefetch" href="./maps/village.json">
+<link rel="prefetch" href="./maps/park.json">
+<link rel="prefetch" href="./maps/playroom.json">
+<link rel="prefetch" href="./maps/desk.json">
+<link rel="prefetch" href="./maps/birthday.json">
+<link rel="prefetch" href="./maps/mars.json">
+<link rel="prefetch" href="./maps/space.json">
+<link rel="prefetch" href="./maps/crystal_cave.json">
+<link rel="prefetch" href="./maps/volcano_land.json">
+<link rel="prefetch" href="./maps/north_pole.json">
+<link rel="prefetch" href="./maps/winter_town.json">
+<link rel="prefetch" href="./maps/pond.json">
+<link rel="prefetch" href="./maps/ocean.json">
+<link rel="prefetch" href="./maps/deep_sea.json">
+<link rel="prefetch" href="./maps/sky_clouds.json">
+<link rel="prefetch" href="./maps/rainbow.json">
+<link rel="prefetch" href="./maps/cherry.json">
+<link rel="prefetch" href="./maps/temple.json">
+<link rel="prefetch" href="./maps/camp.json">
+<link rel="prefetch" href="./maps/spooky.json">
+<link rel="prefetch" href="./maps/pumpkins.json">
+<link rel="prefetch" href="./maps/mushroom_wood.json">
+<link rel="prefetch" href="./maps/windy_fields.json">
+<link rel="prefetch" href="./maps/zoo.json">
+<link rel="prefetch" href="./maps/race.json">
+<link rel="prefetch" href="./maps/airport.json">
+<link rel="prefetch" href="./maps/station.json">
+<link rel="prefetch" href="./maps/night_city.json">
+<link rel="prefetch" href="./maps/rainy_day.json">
+<link rel="prefetch" href="./maps/island.json">
+<link rel="prefetch" href="./maps/sunset_beach.json">
+<link rel="prefetch" href="./maps/dragon_peak.json">
+<link rel="prefetch" href="./maps/fairy_garden.json">
+<link rel="prefetch" href="./maps/lake.json">
+<link rel="prefetch" href="./maps/blank.json">
+<link rel="preload" as="image" href="./thumbs/art/start.jpg" fetchpriority="low">
+<style>#splash{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<!-- /speed -->
 </head>
 <body>
   <div id="app">

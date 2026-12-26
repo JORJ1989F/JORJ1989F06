@@ -1,6 +1,82 @@
 <!DOCTYPE html>
 <!-- Heron Knights. Produced by Jack Orville Rose Jr -->
-<html lang="en"><head><meta charset="utf-8"><title>Heron Knights</title><meta name="author" content="Produced by Jack Orville Rose Jr"><meta name="description" content="Ride a giant plush heron over a lava-lit basalt archipelago. Flap on the beat, get higher, win the duel."><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><link rel="icon" href="./icon.png">  <script type="module" crossorigin src="./assets/index-j5R7k9az.js"></script>
+<html lang="en"><head><meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="preload" as="font" type="font/woff2" href="./fonts/cinzel-latin-900-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/alegreya-sans-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/alegreya-sans-latin-500-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="./tex/felt_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/felt_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/basalt_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/basalt_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/rockgrey_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/rockgrey_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/rockmoss_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/rockmoss_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/lavarock_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/lavarock_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/crust_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/crust_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/sulphur_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/sulphur_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/ashg_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/ashg_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/smoke.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./toys/fennel.bin">
+<link rel="prefetch" href="./toys/corin.bin">
+<link rel="prefetch" href="./toys/bee.bin">
+<link rel="prefetch" href="./toys/seed.bin">
+<link rel="prefetch" href="./toys/inkwell.bin">
+<link rel="prefetch" href="./toys/maud.bin">
+<link rel="prefetch" href="./toys/wisp.bin">
+<link rel="prefetch" href="./toys/boulder.bin">
+<link rel="prefetch" href="./toys/saffron.bin">
+<link rel="prefetch" href="./toys/petrel.bin">
+<link rel="prefetch" href="./toys/stoat.bin">
+<link rel="prefetch" href="./toys/tern.bin">
+<link rel="prefetch" href="./toys/ferret.bin">
+<link rel="prefetch" href="./toys/gannet.bin">
+<link rel="prefetch" href="./toys/polecat.bin">
+<link rel="prefetch" href="./toys/skua.bin">
+<link rel="prefetch" href="./toys/pelican.bin">
+<link rel="prefetch" href="./toys/tuppence.bin">
+<link rel="prefetch" href="./toys/howdah.bin">
+<link rel="prefetch" href="./toys/lantern.bin">
+<link rel="prefetch" href="./toys/banner.bin">
+<link rel="prefetch" href="./toys/nest.bin">
+<link rel="prefetch" href="./toys/crates.bin">
+<link rel="prefetch" href="./toys/pie.bin">
+<link rel="prefetch" href="./toys/pepper.bin">
+<link rel="prefetch" href="./toys/horn.bin">
+<link rel="prefetch" href="./toys/gull.bin">
+<link rel="prefetch" href="./toys/drake.bin">
+<link rel="prefetch" href="./toys/cormorant.bin">
+<link rel="prefetch" href="./toys/marten.bin">
+<link rel="prefetch" href="./toys/badger.bin">
+<link rel="prefetch" href="./toys/shrike.bin">
+<link rel="prefetch" href="./toys/weasel.bin">
+<link rel="prefetch" href="./toys/puffin.bin">
+<link rel="prefetch" href="./toys/mole.bin">
+<link rel="prefetch" href="./toys/magpie.bin">
+<link rel="prefetch" href="./toys/moth.bin">
+<link rel="prefetch" href="./toys/albatross.bin">
+<link rel="prefetch" href="./toys/wolverine.bin">
+<link rel="prefetch" href="./toys/hail.bin">
+<link rel="prefetch" href="./toys/frigate.bin">
+<link rel="prefetch" href="./toys/kettle.bin">
+<link rel="prefetch" href="./toys/barge.bin">
+<link rel="prefetch" href="./toys/barrel.bin">
+<link rel="prefetch" href="./toys/pudding.bin">
+<link rel="prefetch" href="./toys/rod.bin">
+<link rel="prefetch" href="./toys/pippa.bin">
+<link rel="prefetch" href="./toys/thrift.bin">
+<link rel="preload" as="image" href="./tex/dome_perch.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./toys/fennel_h.bin">
+<link rel="prefetch" href="./toys/corin_h.bin">
+<style>#load{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
+<title>Heron Knights</title><meta name="author" content="Produced by Jack Orville Rose Jr"><meta name="description" content="Ride a giant plush heron over a lava-lit basalt archipelago. Flap on the beat, get higher, win the duel."><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><link rel="icon" href="./icon.png">  <script type="module" crossorigin src="./assets/index-j5R7k9az.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-DfCyc7Ko.css">
 </head>
 <body><canvas id="c"></canvas><div id="ui"></div><div id="touch" hidden><div id="pad"><i></i></div><button id="fold" aria-label="Fold wings">&#9660;</button><button id="flap" aria-label="Flap">Flap</button></div><div id="load"><b>Heron Knights</b><span><i></i></span></div></body></html>

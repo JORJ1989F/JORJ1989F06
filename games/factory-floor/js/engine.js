@@ -98,7 +98,7 @@ export function draw(time, fade = 1) {
 
 /* ---------- painted textures ---------- */
 const PER = 256, perm = new Float32Array(PER * PER); for (let i = 0; i < perm.length; i++) perm[i] = rnd();
-function vn(x, y, p) { const xi = Math.floor(x), yi = Math.floor(y); let fx = x - xi, fy = y - yi; fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy); const X0 = ((xi % p) + p) % p, X1 = (X0 + 1) % p, Y0 = (((yi % p) + p) % p) * PER, Y1 = ((((yi + 1) % p) + p) % p) * PER; const a = perm[X0 + Y0], b = perm[X1 + Y0], c = perm[X0 + Y1], d = perm[X1 + Y1]; return a + (b - a) * fx + (c - a + (a - b - c + d) * fx) * fy; }
+function vn(x, y, p) { const xi = Math.floor(x) | 0, yi = Math.floor(y) | 0; let fx = x - xi, fy = y - yi; fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy); p |= 0; let X0 = xi % p | 0, Y = yi % p | 0; if (X0 < 0) X0 += p; if (Y < 0) Y += p; const X1 = X0 + 1 === p ? 0 : X0 + 1, Y0 = Y * PER, Y1 = Y + 1 === p ? 0 : (Y + 1) * PER; const a = perm[X0 + Y0], b = perm[X1 + Y0], c = perm[X0 + Y1], d = perm[X1 + Y1]; return a + (b - a) * fx + (c - a + (a - b - c + d) * fx) * fy; }
 export function fbm(u, v, p, o = 4) { let s = 0, a = .5, t = 0; for (let i = 0; i < o; i++) { s += a * vn(u * p + i * 17, v * p + i * 31, p); t += a; a *= .5; p = Math.min(p * 2, PER); } return s / t; }
 export function paintTex(n, fn, o = {}) {
   const d = new Uint8Array(n * n * 4); const c = [0, 0, 0];

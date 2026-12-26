@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<meta charset="utf-8">
+<meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="preload" as="font" type="font/woff2" href="./fonts/im-fell-english-latin-400-italic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/im-fell-english-latin-400-normal.woff2" crossorigin>
+<!-- /speed -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hollow Woods</title>
@@ -10,8 +14,8 @@
 <meta name="theme-color" content="#07090a">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="pwa-icons/icon-192.png"><link rel="apple-touch-icon" href="pwa-icons/icon-192.png">
 <style>
-@font-face{font-family:HWF;font-style:italic;src:url(fonts/im-fell-english-latin-400-italic.woff2) format('woff2')}
-@font-face{font-family:HWF;font-style:normal;src:url(fonts/im-fell-english-latin-400-normal.woff2) format('woff2')}
+@font-face{font-display:swap;font-family:HWF;font-style:italic;src:url(fonts/im-fell-english-latin-400-italic.woff2) format('woff2')}
+@font-face{font-display:swap;font-family:HWF;font-style:normal;src:url(fonts/im-fell-english-latin-400-normal.woff2) format('woff2')}
 *{box-sizing:border-box}[hidden]{display:none!important}
 html,body{margin:0;height:100%;background:#050607;overflow:hidden;color:#fff;font:italic 19px/1.4 HWF,Georgia,serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
 #c{position:fixed;left:50%;transform:translateX(-50%);touch-action:none;opacity:0;transition:opacity .8s}.ready #c{opacity:1}

@@ -1,6 +1,6 @@
 /* Cathedral of Light - leaded tracery holding three glass numerals. Produced by Jack Orville Rose Jr */
 @font-face{font-family:Bungee;src:url(/fonts/Bungee.woff2) format('woff2');font-display:block}
-@font-face{font-family:Rubik;font-weight:400;src:url(/fonts/Rubik-400.woff2) format('woff2')}@font-face{font-family:Rubik;font-weight:600;src:url(/fonts/Rubik-600.woff2) format('woff2')}@font-face{font-family:Rubik;font-weight:700;src:url(/fonts/Rubik-700.woff2) format('woff2')}
+@font-face{font-display:swap;font-family:Rubik;font-weight:400;src:url(/fonts/Rubik-400.woff2) format('woff2')}@font-face{font-display:swap;font-family:Rubik;font-weight:600;src:url(/fonts/Rubik-600.woff2) format('woff2')}@font-face{font-display:swap;font-family:Rubik;font-weight:700;src:url(/fonts/Rubik-700.woff2) format('woff2')}
 :root{--night:#0A0F1E;--chalk:#F5F5F0;--rose:#EBA0B4;--ember:#F0643C;--lead:#5b6272;--leadD:#23283a;--gold:#d8a65a;--k:1}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html{font-size:calc(max(16px,min(1.78vh,1.5vw))*var(--k))}

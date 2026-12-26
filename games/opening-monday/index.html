@@ -1,6 +1,108 @@
 <!DOCTYPE html>
 <!-- Opening Monday. Produced by Jack Orville Rose Jr -->
-<html lang="en"><head><meta charset="utf-8"><title>Opening Monday</title>
+<html lang="en"><head><meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./vendor/three.js">
+<link rel="modulepreload" href="./js/glsl.js">
+<link rel="modulepreload" href="./js/gfx.js">
+<link rel="modulepreload" href="./js/terrain.js">
+<link rel="modulepreload" href="./js/props.js">
+<link rel="modulepreload" href="./js/deer.js">
+<link rel="modulepreload" href="./js/world.js">
+<link rel="modulepreload" href="./js/weapons.js">
+<link rel="modulepreload" href="./js/season.js">
+<link rel="modulepreload" href="./js/places.js">
+<link rel="modulepreload" href="./js/input.js">
+<link rel="modulepreload" href="./js/audio.js">
+<link rel="modulepreload" href="./js/ui.js">
+<link rel="modulepreload" href="./js/sky.js">
+<link rel="modulepreload" href="./js/herd.js">
+<link rel="modulepreload" href="./js/treegen.js">
+<link rel="modulepreload" href="./js/map.js">
+<link rel="modulepreload" href="./js/flora.js">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/national-park-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/national-park-latin-500-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="./tex/g0_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g0_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g1_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g1_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g2_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g2_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g3_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g3_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g4_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g4_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g5_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g5_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g6_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g6_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g7_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g7_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g8_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g8_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g9_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g9_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g10_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g10_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g11_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/g11_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b0_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b0_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b1_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b1_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b2_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b2_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b3_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b3_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b4_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b4_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b5_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/b5_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf0_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf0_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf1_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf1_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf2_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf2_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf3_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf3_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf4_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf4_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf5_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf5_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf6_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf6_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf7_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf7_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf8_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf8_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf9_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf9_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf10_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/leaf10_a.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_boards_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_corr_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_rust_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_brick_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_plank_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_concrete_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_canvas_c.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_boards_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_corr_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_rust_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_brick_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_plank_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_concrete_n.webp" fetchpriority="low">
+<link rel="preload" as="image" href="./tex/p_canvas_n.webp" fetchpriority="low">
+<link rel="prefetch" href="./mdl/buck.bin">
+<link rel="prefetch" href="./mdl/doe.bin">
+<link rel="prefetch" href="./mdl/hands.bin">
+<link rel="preload" as="image" href="./art/place-wallback.jpg" fetchpriority="low">
+<link rel="prefetch" href="./maps/wallback.bin">
+<style>#load{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
+<title>Opening Monday</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="A realistic 3D whitetail season on twelve real West Virginia hunting grounds. Read the wind, sit still, and let the young ones walk.">
 <meta name="author" content="Produced by Jack Orville Rose Jr">

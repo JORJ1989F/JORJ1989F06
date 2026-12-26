@@ -23,7 +23,7 @@ export function endSplash() {
       splash.classList.add('bye');
       setTimeout(() => { splash.remove(); done(); }, prefs.calm ? 20 : 280);
     };
-    const wait = !prefs.splash ? 0 : prefs.calm ? 300 : Math.max(0, 2600 - performance.now() + (window.splashAt || 0));
+    const wait = !prefs.splash ? 0 : prefs.calm ? 300 : Math.max(0, 1200 - performance.now() + (window.splashAt || 0));
     splash.addEventListener('pointerdown', leave);
     window.addEventListener('keydown', leave, { once: true });
     setTimeout(leave, wait);
