@@ -60,7 +60,7 @@ scene.fog = new THREE.FogExp2(0xb8c6d4, 0.000022);
 
 const sunLight = new THREE.DirectionalLight(0xffffff, 3);
 sunLight.castShadow = true;
-sunLight.shadow.mapSize.set(4096, 4096);
+sunLight.shadow.mapSize.set(1024, 1024);
 const sc = sunLight.shadow.camera; sc.left = -180; sc.right = 180; sc.top = 180; sc.bottom = -180; sc.near = 1; sc.far = 6000;
 sunLight.shadow.bias = -0.0004; sunLight.shadow.normalBias = 0.4;
 scene.add(sunLight, sunLight.target);

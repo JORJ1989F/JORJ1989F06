@@ -248,7 +248,7 @@ export class Drone {
     const target = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), y);
     this.q.slerp(target, Math.min(1, dt * 6));
   }
-  crash(kind) {
+  crash(kind) {window.Rumble&&Rumble.hit(1,.8,420);
     this.crashed = kind; this.armed = false; this.auto = null; this.landed = true;
     this.motor.fill(0);
   }

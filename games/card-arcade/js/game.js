@@ -8,7 +8,7 @@ for(const k of ['peek','redraw','boost'])delete sv[k];
 sv.max=Math.max(1,Math.min(1000,Number(sv.max)||1));
 const persist=()=>{if(window.DemoSession)return;try{localStorage.setItem('ss_save',JSON.stringify(sv))}catch(e){}};
 let sel=sv.max,g=null,muted=false,AC;
-function sfx(f,d=.12,t='triangle'){if(muted)return;try{AC=AC||new AudioContext();const o=AC.createOscillator(),v=AC.createGain();o.type=t;o.frequency.value=f;v.gain.value=.08;v.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(v);v.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
+function sfx(f,d=.12,t='triangle'){window.Rumble&&Rumble.hit(0,.22,22,1);if(muted)return;try{AC=AC||new AudioContext();const o=AC.createOscillator(),v=AC.createGain();o.type=t;o.frequency.value=f;v.gain.value=.08;v.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(v);v.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
 const jingle=a=>a.forEach((f,i)=>setTimeout(()=>sfx(f,.18,'square'),i*110));
 $('#mute').onclick=()=>{muted=!muted;$('#mute').textContent=muted?'🔇':'🔊'};
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e.t);e.t=setTimeout(()=>e.style.display='none',1800)}

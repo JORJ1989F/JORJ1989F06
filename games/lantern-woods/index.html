@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><script src="../shared/gamekit.js" data-game="lantern-woods" data-move="wasd" data-btn="Use:KeyE,Run:ShiftLeft,Bag:KeyI,Build:KeyB"></script>
+<script src="../shared/rumble.js" data-power="0.8" data-map='{"sel":"","pick":"tick","swoosh":"tap","gem":"tick"}'></script>
 <script src="../shared/pop.js"></script><script src="../shared/hubpad.js" data-app="weird-games/games/lanternwoods"></script><meta charset="utf-8"><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
 <title>Lantern Woods: The Last Light</title>
 <meta name="author" content="Jack Orville Rose Jr">
@@ -3665,7 +3666,7 @@ const AUDFX={
  swoosh:(c,t,d)=>audNoise(t,.2,.2,d,1500),
  chime:(c,t,d)=>{audTone(988,t,.3,'sine',.25,d);audTone(1319,t+.08,.4,'sine',.2,d)}
 };
-function sfx(n){try{if(!AUD.s||!AUD.ctx||AUD.ctx.state!='running'||typeof BOT!='undefined'&&BOT.on)return;const f=AUDFX[n];if(f)f(AUD.ctx,AUD.ctx.currentTime+.005,AUD.sg)}catch(e){}}
+function sfx(n){window.Rumble&&Rumble.sfx(n);try{if(!AUD.s||!AUD.ctx||AUD.ctx.state!='running'||typeof BOT!='undefined'&&BOT.on)return;const f=AUDFX[n];if(f)f(AUD.ctx,AUD.ctx.currentTime+.005,AUD.sg)}catch(e){}}
 // ---- soundtrack (three procedural tracks)
 const AUDT={
  calm:{bpm:78,root:57,sc:[0,3,5,7,10],ch:[[0,7,12],[-4,3,8],[3,10,15],[-2,5,10]],lead:'sine',bass:'sine',hat:0,arp:1},

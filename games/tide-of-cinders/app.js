@@ -8,7 +8,7 @@ let ambient=new Audio('./audio/ocean-ambience.wav');ambient.loop=true;ambient.vo
 let effect=new Audio('./audio/field-action.wav');effect.volume=settings.muted?0:settings.volume;
 let audioStarted=false,toastTimer,canvas,ctx;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function ping(){if(settings.muted)return;try{effect.currentTime=0;effect.volume=settings.volume;effect.play().catch(()=>{})}catch{}}
+function ping(){window.Rumble&&Rumble.hit(.4,.4,80);if(settings.muted)return;try{effect.currentTime=0;effect.volume=settings.volume;effect.play().catch(()=>{})}catch{}}
 function startAudio(){if(!audioStarted&&!settings.muted){audioStarted=true;ambient.play().catch(()=>{})}}
 function notify(s){toastEl.textContent=s;toastEl.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2100)}
 function freshCampaign(difficulty){return {seed:Math.floor(Math.random()*1e9),difficulty,mission:0,resources:{scrap:8,rations:8,cells:6,meds:3,intel:2},wounds:{},upgrades:{fieldcraft:0,logistics:0,signals:0},completed:[],milestones:[],discoveries:[],stats:{wins:0,kills:0,shots:0,damage:0,retreats:0,crewSaved:0},route:[],roster:operatives.slice(0,4).map(o=>o.id),fieldKit:false,created:Date.now()}}

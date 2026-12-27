@@ -18,7 +18,7 @@ const $ = id => document.getElementById(id), V = (x, y, z) => new THREE.Vector3(
   const p = new THREE.PMREMGenerator(renderer); scene.environment = p.fromScene(e, .012, .1, 200).texture; scene.environmentIntensity = 1;
 }
 scene.background = new THREE.Color(0x59625f).multiplyScalar(.3); scene.fog = new THREE.Fog(new THREE.Color(0x8c979b).multiplyScalar(.42), 45, 300);
-const key = new THREE.DirectionalLight(0xfff1dc, 2.5); key.castShadow = true; key.shadow.mapSize.setScalar(matchMedia('(pointer:coarse)').matches ? 2048 : 4096); { const c = key.shadow.camera; c.left = c.bottom = -9.5; c.right = c.top = 9.5; c.near = 5; c.far = 60; } key.shadow.normalBias = .012; key.shadow.bias = -.0003; key.shadow.radius = 3; scene.add(key, key.target);
+const key = new THREE.DirectionalLight(0xfff1dc, 2.5); key.castShadow = true; key.shadow.mapSize.setScalar(matchMedia('(pointer:coarse)').matches ? 1024 : 1024); { const c = key.shadow.camera; c.left = c.bottom = -9.5; c.right = c.top = 9.5; c.near = 5; c.far = 60; } key.shadow.normalBias = .012; key.shadow.bias = -.0003; key.shadow.radius = 3; scene.add(key, key.target);
 const rim = new THREE.DirectionalLight(0xbfd8ff, 1.1); scene.add(rim, rim.target);
 
 /* ---------- hall ---------- */
@@ -110,11 +110,11 @@ $('bFull').onclick = () => { document.fullscreenElement ? document.exitFullscree
 $('pass').onclick = () => stations[cur]?.judge?.(true); $('rej').onclick = () => stations[cur]?.judge?.(false);
 
 /* ---------- resolution ---------- */
-const RES = [['Auto', 0], ['4K', 8294400], ['1440p', 3686400], ['1080p', 2073600], ['720p', 921600]]; let res = 0, level = matchMedia('(pointer:coarse)').matches ? 3 : 1, slow = 0, seen = 0;
+const RES = [['Auto', 0], ['4K', 8294400], ['1440p', 3686400], ['1080p', 2073600], ['720p', 921600]]; let res = 0, level = 4, slow = 0, seen = 0;
 const testPx = +new URLSearchParams(location.search).get('px') || 0;
 function fit() { const w = innerWidth, h = innerHeight, l = res || level; setSize(w, h, testPx || RES[l][1], testPx ? { samples: 4 } : {}); $('bRes').textContent = `${RES[res][0]}: ${size.w} × ${size.h}`; }
 function taps() { setTaps([44, 40, 40, 36, 24][res || level]); }
-$('bRes').onclick = () => { res = (res + 1) % RES.length; if (!res) { level = 1; } seen = slow = 0; taps(); fit(); ui.toast(res === 1 ? 'Locked to 4K. Switch back to Auto if it stutters.' : res ? `Rendering at ${RES[res][0]}` : 'Auto starts at 4K and steps down only if needed', 1); toastT = 3; if ($('hud').hidden) flash($('bRes')); };
+$('bRes').onclick = () => { res = (res + 1) % RES.length; if (!res) { level = 4; } seen = slow = 0; taps(); fit(); ui.toast(res === 1 ? 'Locked to 4K. Switch back to Auto if it stutters.' : res ? `Rendering at ${RES[res][0]}` : 'Auto keeps the picture small so it runs smoothly', 1); toastT = 3; if ($('hud').hidden) flash($('bRes')); };
 const flash = e => e.animate?.([{ opacity: .4 }, { opacity: 1 }], 250);
 addEventListener('resize', fit);
 function pace(ms) { if (res || document.hidden || ++seen < 25) return; slow = slow * .94 + ms * .06; if (seen > 70 && slow > 30 && level < 4) { level++; seen = 0; slow = 16; taps(); fit(); } }

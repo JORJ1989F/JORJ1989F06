@@ -1,5 +1,5 @@
 // Vesperine — keyboard, controller and touch, folded into one state.
-export const I={x:0,z:0,jump:false,act:false,tail:false,sneak:false,pj:0,pa:0,pt:0,pause:0,ok:0,back:0,nx:0,ny:0,dev:'keys',bot:null,rumble(a,ms){try{const g=navigator.getGamepads?.()[gi];g?.vibrationActuator?.playEffect('dual-rumble',{duration:ms,strongMagnitude:a,weakMagnitude:a*.6});}catch{}}};
+export const I={x:0,z:0,jump:false,act:false,tail:false,sneak:false,pj:0,pa:0,pt:0,pause:0,ok:0,back:0,nx:0,ny:0,dev:'keys',bot:null,rumble(a,ms){window.Rumble&&Rumble.phone(a,ms);try{const g=navigator.getGamepads?.()[gi];g?.vibrationActuator?.playEffect('dual-rumble',{duration:ms,strongMagnitude:a,weakMagnitude:a*.6});}catch{}}};
 const K={},down=new Set;let gi=0,prev={},rep=0;const T={on:false,x:0,z:0,jump:false,act:false,tail:false,sneak:false};
 const map={ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',ArrowUp:'u',KeyW:'u',ArrowDown:'d',KeyS:'d',Space:'jump',KeyE:'act',KeyF:'act',KeyQ:'tail',ShiftLeft:'sneak',ShiftRight:'sneak',KeyC:'sneak',Escape:'pause',KeyP:'pause',Enter:'ok',Backspace:'back'};
 addEventListener('keydown',e=>{const m=map[e.code];if(m){I.dev='keys';if(!K[m])down.add(m);K[m]=1;if(/^(Arrow|Space)/.test(e.code))e.preventDefault();}});
