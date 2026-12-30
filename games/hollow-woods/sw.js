@@ -1,6 +1,6 @@
 /* Hollow Woods offline copy. With a connection the game is always the newest one; without it, the saved copy runs.
    Music is saved a track at a time, the first time it plays. */
-const C = 'hollowwoods-start-3-kit6', M = 'hollowwoods-start-music';
+const C = 'hollowwoods-start-3-kit7', M = 'hollowwoods-start-music';
 const CORE = ['./', 'core.js', 'art.js', 'play.js', 'sound.js', 'save.js', 'ui.js', 'manifest.webmanifest', 'pwa-icons/icon-192.png',
   'fonts/im-fell-english-latin-400-italic.woff2', 'fonts/im-fell-english-latin-400-normal.woff2'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' }))))); });
